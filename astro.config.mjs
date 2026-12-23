@@ -2,7 +2,7 @@
 import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
-export default defineConfig({
+export default defineConfig(({command})=>({
     site: 'https://Community-Alliance-of-Fresno.github.io',
-    // base: '/CAN-Landing-Page',
-});
+    base: command === 'build' ? '/CAN-Landing-Page' : '/',
+}));
