@@ -1,0 +1,19 @@
+@use "../variables/" as *;
+
+.page-main{
+    min-height: 100%;
+    display: grid;
+    grid-template-columns: 1fr 70ch 1fr;
+    // grid-template-rows: $height-header 1fr $height-footer;
+    // grid-template-areas:
+    //     "header header header"
+    //     ". content ."
+    //     "footer footer footer"
+    // ;
+    grid-template-rows: $height-header 1fr;
+    grid-template-areas:
+        "header header header"
+        ". content ."
+    ;
+    gap: 2rem;
+}

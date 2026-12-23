@@ -1,0 +1,12 @@
+main.content{
+    grid-area: content;
+    height: 200vh;
+    font-size: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    padding-bottom: 20rem;
+    h1{
+        font-size: 2.5rem;
+    }
+}
