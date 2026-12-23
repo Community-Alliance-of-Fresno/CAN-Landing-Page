@@ -11,14 +11,18 @@ import logo from '../assets/fresno-community-alliance-logo.webp';
 		<meta name="viewport" content="width=device-width" />
 		<!-- <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" /> -->
-		<link rel="icon" href="/favicon.webp" />
+		<!-- <link rel="icon" href="/favicon.webp" /> -->
+		<link rel="icon" href={`${import.meta.env.BASE_URL}favicon.webp`} />
 		<meta name="generator" content={Astro.generator} />
 		<title>Community Alliance</title>
 	</head>
 	<body>
 		<div class="page-main">
 			<header class="header-main">
-				<img src={logo.src} alt="Fresno Community Alliance Logo" />
+				<img
+					src={`${import.meta.env.BASE_URL}${logo.src.replace(/^\/+/, '')}`}
+					alt="Fresno Community Alliance Logo"
+				/>
 			</header>
 			<main class="content">
 				<slot />
